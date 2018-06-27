@@ -1,3 +1,3 @@
 Главная страница
 
-[Click here](wiki/Example::Page) 
+[Click here](wiki/Day1) 
