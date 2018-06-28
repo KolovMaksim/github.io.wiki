@@ -1,1 +1,1 @@
-Изучал MarkDown
+Изучение языка MarkDown.
